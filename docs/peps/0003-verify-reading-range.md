@@ -1,3 +1,13 @@
+---
+type: decision
+id: "0003"
+title: "Verify answers \"from how far does each marker read?\", per camera"
+package: aruco-studio
+status: accepted
+date: 2026-10-21
+tags: [decision]
+---
+
 # 0003 — Verify answers "from how far does each marker read?", per camera
 
 Date: 2026-10-21 · Status: accepted · Merged: lane/os-verifyrange (decisions 1–2); decision 3 from lane/os-onecv

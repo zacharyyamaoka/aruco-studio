@@ -1,3 +1,13 @@
+---
+type: decision
+id: "0004"
+title: "New markers take the lowest free ids; Re-ID numbers a selection from a start, in reading order"
+package: aruco-studio
+status: accepted
+date: 2026-11-13
+tags: [decision]
+---
+
 # 0004 — New markers take the lowest free ids; Re-ID numbers a selection from a start, in reading order
 
 Date: 2026-11-13 · Status: accepted · Merged: lane/os-margins-reid

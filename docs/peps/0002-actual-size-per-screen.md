@@ -1,3 +1,13 @@
+---
+type: decision
+id: "0002"
+title: "Actual size is an estimate first, calibrated per screen"
+package: aruco-studio
+status: accepted
+date: 2026-10-21
+tags: [decision]
+---
+
 # 0002 — Actual size is an estimate first, calibrated per screen
 
 Date: 2026-10-21 · Status: accepted · Merged: lane/os-actualsize

@@ -1,3 +1,13 @@
+---
+type: decision
+id: "0001"
+title: "Home thumbnails are drawn in the browser, kept by content hash"
+package: aruco-studio
+status: accepted
+date: 2026-10-21
+tags: [decision]
+---
+
 # 0001 — Home thumbnails are drawn in the browser, kept by content hash
 
 Date: 2026-10-21 · Status: accepted · Merged: lane/os-thumbs
